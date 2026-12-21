@@ -9,7 +9,7 @@ Kode original, bukan salinan bot berbayar mana pun.
   lewati komentar, jeda 7–14 menit tiap 20 Follow, 50 Follow lalu jeda
   60–70 menit, Like tidak dihitung target, tanpa DM.
   Butuh Playwright: `pip install playwright && playwright install chromium`
-  dan `pr_cookie` + `instagram_cookie` di config.
+  Login mode manual **cookie saja**: isi `pr_cookie` dan `instagram_cookie`, tanpa API key, tanpa password.
 - `"mode": "api"` — worker API key, batas 25/jam dan 75/hari.
 
 ## Cara kerja mode API
