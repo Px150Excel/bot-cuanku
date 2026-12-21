@@ -124,6 +124,11 @@ def main():
 
 if __name__ == "__main__":
     try:
-        main()
+        cfg = load_config()
+        if cfg.get("mode") == "manual":
+            import manual
+            manual.main()
+        else:
+            main()
     except KeyboardInterrupt:
         print("\n👋 Bot berhenti.")
