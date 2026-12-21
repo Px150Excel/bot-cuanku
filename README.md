@@ -3,7 +3,16 @@
 Bot worker tugas Instagram PR.SOCIAL. **Gratis, tanpa lisensi, tanpa durasi.**
 Kode original, bukan salinan bot berbayar mana pun.
 
-## Cara kerja
+## Dua mode
+- `"mode": "manual"` — tugas manual situs seperti di browser: buka halaman
+  tugas PR.SOCIAL, sortir terbaru, pilih rate terbesar, Follow+Like,
+  lewati komentar, jeda 7–14 menit tiap 20 Follow, 50 Follow lalu jeda
+  60–70 menit, Like tidak dihitung target, tanpa DM.
+  Butuh Playwright: `pip install playwright && playwright install chromium`
+  dan `pr_cookie` + `instagram_cookie` di config.
+- `"mode": "api"` — worker API key, batas 25/jam dan 75/hari.
+
+## Cara kerja mode API
 1. Mengambil order Follow dari Worker API resmi PR.SOCIAL.
 2. Melakukan follow memakai cookie sesi Instagram milikmu sendiri.
 3. Mengonfirmasi order ke PR.SOCIAL (status `on_check`, dibayar setelah verifikasi).
